@@ -1,0 +1,486 @@
+{
+  "settings": {
+    "site": {
+      "brand": { "tr": "Gülüş Rotası", "en": "Smile Route" },
+      "descriptor": { "tr": "Ağız ve Diş Sağlığı", "en": "Oral and Dental Health" },
+      "slogan": "Right Choice Turkiye",
+      "web": "www.rightchoiceturkiye.com",
+      "email": "info@rightchoiceturkiye.com",
+      "phone": "+90 (850) 777 00 22",
+      "address": { "tr": "Selçuk Mahallesi, Kaleiçi Yat Limanı yanı, 07100 Muratpaşa / Antalya", "en": "Selçuk Mahallesi, by Kaleiçi Marina, 07100 Muratpaşa / Antalya, Türkiye" },
+      "hours": { "tr": "Pazartesi–Cumartesi, 09.00–19.00", "en": "Monday to Saturday, 09:00–19:00" },
+      "map": "Kaleiçi Yat Limanı, Antalya",
+      "logo": "",
+      "logo_en": "",
+      "favicon": "",
+      "video": "assets/video/tanitim.mp4",
+      "video_poster": "assets/video/tanitim.jpg"
+    }
+  },
+  "pages": [
+    {
+      "slug": "anasayfa", "sort": 1, "image": "assets/img/hekim-rontgen-anlatimi.jpg",
+      "tr": {
+        "nav": "Anasayfa",
+        "title": "Gülüşünüzün rotası Antalya’dan geçiyor.",
+        "lead": "Tedavinizi seçin. Evinizden yapacağınız ilk görüşmeden son kontrole kadar bütün durakları görün.",
+        "cta": "Ön görüşme isteyin",
+        "about_title": "Tedavi ve yolculuk aynı planda",
+        "units_title": "Tıbbi birimlerimiz",
+        "units_text": "Her tedavinin süresi ve seyahat planı farklıdır. Beş birimimiz aynı hasta dosyası üzerinden birlikte çalışır.",
+        "video_title": "Yola çıkmadan kliniği görün",
+        "video_text": "Tedavi odaları, cihazlar ve randevu aralarında dolaşacağınız Kaleiçi bu kısa filmde.",
+        "gallery_title": "Klinikten ve Antalya’dan",
+        "articles_title": "Gelmeden önce okuyun",
+        "contact_title": "Sorunuz varsa buradayız",
+        "contact_text": "Tedavi seçenekleri, tarihler ve konaklama için yazın ya da arayın."
+      },
+      "en": {
+        "nav": "Home",
+        "title": "The road to your smile runs through Antalya.",
+        "lead": "Choose a treatment and see every stop, from the first call at home to your final check-up.",
+        "cta": "Request a consultation",
+        "about_title": "Your treatment and your trip in one plan",
+        "units_title": "Our medical units",
+        "units_text": "Every treatment has its own timing and travel plan. Our five units work together from the same patient file.",
+        "video_title": "See the clinic before you travel",
+        "video_text": "The treatment rooms, the equipment, and the old town you will walk through between appointments, in one short film.",
+        "gallery_title": "From the clinic and from Antalya",
+        "articles_title": "Worth reading before you come",
+        "contact_title": "Ask us anything",
+        "contact_text": "Write or call about treatment options, dates and places to stay."
+      }
+    },
+    {
+      "slug": "kurumsal", "sort": 2, "image": "assets/img/tedavi-ani.jpg",
+      "tr": {
+        "nav": "Kurumsal",
+        "title": "Kurumsal",
+        "lead": "Gülüş Rotası, Antalya’da ağız ve diş sağlığı alanında çalışan bir sağlık turizmi kliniğidir.",
+        "body": "Başka bir şehirde ya da ülkede diş tedavisi yaptırmak, iki ayrı işi aynı anda yönetmek demektir: tedavinin kendisi ve yolculuk. Gülüş Rotası bu ikisini tek planda birleştirmek için kuruldu. Hastalarımız daha bilet almadan hangi gün ne yapılacağını, kaç gün kalacaklarını ve ne zaman yeniden gelmeleri gerektiğini bilir.\n\nİlk görüşmeyi her zaman uzaktan yaparız. Hekimimiz röntgeninizi ve şikâyetinizi değerlendirir, olası seçenekleri ve riskleri anlatır. Kesin plan ise klinikteki muayene ve görüntülemeden sonra netleşir. Planı aceleye getirmez, gerekmeyen bir işlemi önermeyiz.\n\nKliniğimiz Kaleiçi’ne yürüme mesafesindedir. Muayene, görüntüleme ve sterilizasyon aynı çatı altında olduğu için randevular arasında şehir içinde dolaşmanız gerekmez. Eve döndüğünüzde de kontrol takviminiz sürer ve hekiminizle görüntülü görüşmeye devam edersiniz.",
+        "table_title": "Donanım ve teçhizat",
+        "table_text": "Tedavide kullandığımız başlıca cihazlar, ne işe yaradıkları ve klinikteki sayıları.",
+        "table_head": ["Cihaz", "Ne için kullanılır?", "Adet"],
+        "table": [
+          ["Konik ışınlı tomografi (KIBT)", "Çene kemiğini üç boyutlu gösterir, implantın yeri bu görüntüde planlanır.", "1"],
+          ["Panoramik röntgen", "Bütün dişleri ve çene kemiğini tek görüntüde gösterir.", "1"],
+          ["Ağız içi tarayıcı", "Ölçü maddesi kullanmadan dijital ölçü alır.", "2"],
+          ["CAD/CAM freze ünitesi", "Kron ve laminaların klinikte üretilmesini sağlar.", "1"],
+          ["Dental operasyon mikroskobu", "Kanal tedavisinde ince kanalları büyüterek gösterir.", "1"],
+          ["İmplant motoru (fizyodispenser)", "İmplant yuvasını kontrollü hızda, serumla soğutarak hazırlar.", "2"],
+          ["B sınıfı otoklav", "Aletleri vakumlu buharla sterilize eder.", "2"],
+          ["Diş üniti", "Muayene ve tedavinin yapıldığı koltuk ve cihaz takımıdır.", "6"]
+        ],
+        "ol_title": "Tedavi süreci",
+        "ol": [
+          "Online ön görüşmede şikâyetinizi, eski röntgenlerinizi ve beklentinizi konuşuruz.",
+          "Olası tedaviyi, süreyi ve kalacağınız gün sayısını yazılı taslak plan olarak göndeririz.",
+          "Sizi havalimanından karşılar, konaklama yerinize ulaştırırız.",
+          "Muayene ve görüntülemeden sonra planı birlikte kesinleştiririz.",
+          "Randevularınızı, aralarında dinlenecek zaman bırakarak tamamlarız.",
+          "Dönüşten önce son kontrolü yapar, sonraki görüşmelerin tarihini belirleriz."
+        ],
+        "ul_title": "Çalışma ilkelerimiz",
+        "ul": [
+          "Her hasta için ayrı açılan steril alet paketi",
+          "İşlemden önce yazılı bilgilendirme ve onam",
+          "Seçeneklerin yararı kadar risklerinin de anlatılması",
+          "Türkçe ve İngilizce konuşan hasta danışmanı",
+          "Dişe en az dokunan yöntemin önce değerlendirilmesi",
+          "Röntgenlerin ve malzeme bilgilerinin hastaya teslim edilmesi"
+        ]
+      },
+      "en": {
+        "nav": "About Us",
+        "title": "About Us",
+        "lead": "Smile Route is a health tourism clinic in Antalya that works in oral and dental health.",
+        "body": "Having dental treatment in another city or country means managing two things at once: the treatment itself and the trip. Smile Route was set up to bring them together in one plan. Before they buy a ticket, our patients know what happens on which day, how long they will stay and when they need to come back.\n\nThe first consultation is always remote. Our dentist reviews your X-ray and your concerns, then explains the possible options and their risks. The final plan is only settled after an examination and imaging at the clinic. We do not rush the plan, and we do not suggest work you do not need.\n\nThe clinic is within walking distance of Kaleiçi, the old town. Examination, imaging and sterilisation are under one roof, so you do not have to cross the city between appointments. Your check-up calendar continues after you go home, with video calls to the same dentist.",
+        "table_title": "Equipment",
+        "table_text": "The main devices we use, what they are for and how many we have at the clinic.",
+        "table_head": ["Device", "What is it for?", "Units"],
+        "table": [
+          ["Cone-beam CT (CBCT)", "Shows the jawbone in three dimensions. Implant positions are planned on this image.", "1"],
+          ["Panoramic X-ray", "Shows all the teeth and the jawbone in a single image.", "1"],
+          ["Intraoral scanner", "Takes a digital impression without impression paste.", "2"],
+          ["CAD/CAM milling unit", "Lets us make crowns and veneers at the clinic.", "1"],
+          ["Dental operating microscope", "Magnifies narrow canals during root canal treatment.", "1"],
+          ["Implant motor (physiodispenser)", "Prepares the implant site at a controlled speed, cooled with saline.", "2"],
+          ["Class B autoclave", "Sterilises instruments with vacuum steam.", "2"],
+          ["Dental unit", "The chair and equipment used for examination and treatment.", "6"]
+        ],
+        "ol_title": "How treatment works",
+        "ol": [
+          "In an online consultation we talk about your concerns, earlier X-rays and expectations.",
+          "We send a written draft plan with the likely treatment, its length and the days you will stay.",
+          "We meet you at the airport and take you to your accommodation.",
+          "After the examination and imaging, we settle the plan together.",
+          "We complete your appointments with time to rest in between.",
+          "Before you leave we do a final check and set the dates of your follow-up calls."
+        ],
+        "ul_title": "How we work",
+        "ul": [
+          "A separate sterile instrument pack opened for each patient",
+          "Written information and consent before any procedure",
+          "Risks explained as clearly as benefits",
+          "A patient adviser who speaks Turkish and English",
+          "The least invasive method considered first",
+          "X-rays and material records handed over to the patient"
+        ]
+      }
+    },
+    {
+      "slug": "tibbi-birimler", "sort": 3, "image": "",
+      "tr": {
+        "nav": "Tıbbi Birimler",
+        "title": "Tıbbi Birimler",
+        "lead": "Her birimin altında tedavinin duraklarını ve yaklaşık sürelerini bulacaksınız. Süreler örnektir, kesin planı hekiminiz muayeneden sonra belirler."
+      },
+      "en": {
+        "nav": "Medical Units",
+        "title": "Medical Units",
+        "lead": "Under each unit you will find the stops of the treatment and how long they usually take. The times are examples. Your dentist sets the final plan after the examination."
+      }
+    },
+    {
+      "slug": "doktorlar", "sort": 4, "image": "",
+      "tr": {
+        "nav": "Doktorlar",
+        "title": "Doktorlar",
+        "lead": "Her birimin başında o alanda çalışan bir hekim var. İlk görüşmenizi de tedavinizi de aynı hekim yapar.",
+        "note": "Bu sayfadaki hekimler proje için kurgulanmış örnek profillerdir."
+      },
+      "en": {
+        "nav": "Our Doctors",
+        "title": "Our Doctors",
+        "lead": "Each unit is led by a dentist who works in that field. The same dentist handles your first call and your treatment.",
+        "note": "The dentists on this page are sample profiles written for this project."
+      }
+    },
+    {
+      "slug": "galeri", "sort": 5, "image": "",
+      "tr": {
+        "nav": "Galeri",
+        "title": "Galeri",
+        "lead": "Klinikten, kullandığımız cihazlardan ve randevu aralarında göreceğiniz Antalya’dan kareler."
+      },
+      "en": {
+        "nav": "Gallery",
+        "title": "Gallery",
+        "lead": "The clinic, the equipment we use, and the Antalya you will see between appointments."
+      }
+    },
+    {
+      "slug": "makaleler", "sort": 6, "image": "",
+      "tr": {
+        "nav": "Makaleler",
+        "title": "Makaleler",
+        "lead": "Tedaviye ve yolculuğa hazırlanırken en çok sorulan konuları sade bir dille anlattık."
+      },
+      "en": {
+        "nav": "Articles",
+        "title": "Articles",
+        "lead": "Plain answers to the questions people ask most while preparing for treatment and travel."
+      }
+    },
+    {
+      "slug": "iletisim", "sort": 7, "image": "",
+      "tr": {
+        "nav": "İletişim",
+        "title": "İletişim",
+        "lead": "Tedavi, tarih ve konaklama sorularınız için formu doldurun ya da bizi arayın.",
+        "form_title": "Bize yazın",
+        "form_ok": "Mesajınız ulaştı, teşekkür ederiz. Yanıtımızı yazdığınız e-posta adresine göndereceğiz.",
+        "map_title": "Nasıl gelirsiniz?",
+        "map_text": "Antalya Havalimanı’ndan AntRay tramvayına binip İsmetpaşa durağında inin. Kaleiçi Yat Limanı buradan yürüyerek yaklaşık on beş dakika sürer."
+      },
+      "en": {
+        "nav": "Contact",
+        "title": "Contact",
+        "lead": "Fill in the form or call us about treatment, dates and places to stay.",
+        "form_title": "Write to us",
+        "form_ok": "Your message has reached us, thank you. We will reply to the e-mail address you gave.",
+        "map_title": "Getting here",
+        "map_text": "Take the AntRay tram from Antalya Airport and get off at İsmetpaşa. Kaleiçi Marina is about a fifteen-minute walk from there."
+      }
+    }
+  ],
+  "units": [
+    {
+      "slug": "implantoloji", "sort": 1, "image": "assets/img/implant-modeli.jpg",
+      "tr": {
+        "name": "İmplantoloji", "short": "İmplant",
+        "summary": "Eksik dişin yerine çene kemiğine titanyum kök yerleştirilir, üzerine kalıcı diş yapılır.",
+        "body": "İmplant, eksik bir dişin kökünün yerini alan titanyum bir vidadır. Komşu dişleri kesmeden tek bir dişi tamamlamak da çok sayıda eksikte sabit bir protezi taşımak da mümkündür. Kemiğin yüksekliğini ve kalınlığını üç boyutlu tomografiyle ölçer, implantın yerini bilgisayarda planlarız.\n\nYerleştirilen implantın kemikle kaynaşması genellikle üç ila altı ay sürer. Bu yüzden tedavi çoğu hastada iki seyahate bölünür: ilkinde implant yerleştirilir, ikincisinde kalıcı diş takılır. Kontrolsüz diyabet, sigara ve bazı ilaçlar iyileşmeyi etkileyebilir. Bunları ilk görüşmede mutlaka sorarız.",
+        "trips": "2 seyahat", "stay": "Önce 4–5 gün, sonra 5–7 gün",
+        "stops": [
+          { "t": "Online ön görüşme", "w": "Evinizden", "img": "assets/img/online-gorusme.jpg" },
+          { "t": "Karşılama ve muayene", "w": "1. gün", "img": "assets/img/karsilama.jpg" },
+          { "t": "3B tomografi", "w": "1. gün", "img": "assets/img/panoramik-rontgen.jpg" },
+          { "t": "İmplantın yerleştirilmesi", "w": "2. gün", "img": "assets/img/tedavi-ani.jpg" },
+          { "t": "Kontrol ve dönüş", "w": "4. gün", "img": "assets/img/yat-limani.jpg" },
+          { "t": "Kemikle kaynaşma", "w": "3–6 ay, evinizde", "img": "assets/img/seffaf-cene-modeli.jpg" },
+          { "t": "Kalıcı diş", "w": "2. gelişte", "img": "assets/img/gulus.jpg" }
+        ]
+      },
+      "en": {
+        "name": "Implantology", "short": "Implants",
+        "summary": "A titanium root is placed in the jawbone where a tooth is missing, and a permanent crown is fitted on top.",
+        "body": "An implant is a titanium screw that takes the place of a missing tooth root. It can replace a single tooth without cutting the ones next to it, or carry a fixed bridge when many teeth are missing. We measure the height and width of the bone with a 3D scan and plan the implant position on screen.\n\nAn implant usually takes three to six months to bond with the bone. For most patients this splits the treatment into two trips: the implant is placed on the first, the permanent crown is fitted on the second. Uncontrolled diabetes, smoking and some medicines can affect healing, so we always ask about them in the first call.",
+        "trips": "2 trips", "stay": "4–5 days, then 5–7 days",
+        "stops": [
+          { "t": "Online consultation", "w": "From home" },
+          { "t": "Welcome and exam", "w": "Day 1" },
+          { "t": "3D scan", "w": "Day 1" },
+          { "t": "Implant placement", "w": "Day 2" },
+          { "t": "Check-up, trip home", "w": "Day 4" },
+          { "t": "Bonding with the bone", "w": "3–6 months, at home" },
+          { "t": "Permanent crown", "w": "Second trip" }
+        ]
+      }
+    },
+    {
+      "slug": "estetik-dis-hekimligi", "sort": 2, "image": "assets/img/gulus-tasarimi.jpg",
+      "tr": {
+        "name": "Estetik Diş Hekimliği", "short": "Gülüş tasarımı",
+        "summary": "Dişlerin rengi, boyu ve dizilişi yüzünüze göre planlanır, sonucu işleme başlamadan ağzınızda denersiniz.",
+        "body": "Gülüş tasarımı tek bir işlem değil, bir plandır. Kimi hastada beyazlatma ve küçük bir dolgu yeter, kiminde porselen lamina ya da zirkonyum kron gerekir. Fotoğraf ve dijital ölçüyle hazırladığımız tasarımı önce ekranda, sonra geçici malzemeyle ağzınızda gösteririz. Beğenmediğiniz yeri bu aşamada değiştiririz.\n\nLamina ve kron için dişten bir miktar doku kaldırılır ve bu işlemin geri dönüşü yoktur. Bu yüzden sağlam dişe daha az dokunan seçeneği her zaman önce konuşuruz. Çürük ya da diş eti iltihabı varsa estetik işlemden önce tedavi edilir.",
+        "trips": "1 seyahat", "stay": "6–8 gün",
+        "stops": [
+          { "t": "Online ön görüşme", "w": "Evinizden", "img": "assets/img/online-gorusme.jpg" },
+          { "t": "Muayene ve fotoğraf", "w": "1. gün", "img": "assets/img/hekim-rontgen-anlatimi.jpg" },
+          { "t": "Dijital tasarım", "w": "2. gün", "img": "assets/img/kanal-rontgeni.jpg" },
+          { "t": "Ağızda deneme", "w": "2. gün", "img": "assets/img/gulusunu-gor.jpg" },
+          { "t": "Hazırlık ve ölçü", "w": "3. gün", "img": "assets/img/olcu-modelleri.jpg" },
+          { "t": "Yapıştırma", "w": "6. gün", "img": "assets/img/tedavi-ani.jpg" },
+          { "t": "Son kontrol", "w": "7. gün", "img": "assets/img/gulus.jpg" }
+        ]
+      },
+      "en": {
+        "name": "Cosmetic Dentistry", "short": "Smile design",
+        "summary": "The colour, length and alignment of your teeth are planned around your face, and you try the result before work begins.",
+        "body": "Smile design is a plan, not a single procedure. Some patients only need whitening and a small filling, others need porcelain veneers or zirconia crowns. We prepare the design from photographs and a digital scan, show it to you on screen, then in your mouth with a temporary material. This is the stage to change whatever you do not like.\n\nVeneers and crowns require removing some of the tooth, and this cannot be undone. That is why we always discuss the option that touches healthy teeth least. If there is decay or gum inflammation, it is treated before any cosmetic work.",
+        "trips": "1 trip", "stay": "6–8 days",
+        "stops": [
+          { "t": "Online consultation", "w": "From home" },
+          { "t": "Exam and photos", "w": "Day 1" },
+          { "t": "Digital design", "w": "Day 2" },
+          { "t": "Trial in the mouth", "w": "Day 2" },
+          { "t": "Preparation and scan", "w": "Day 3" },
+          { "t": "Final bonding", "w": "Day 6" },
+          { "t": "Final check", "w": "Day 7" }
+        ]
+      }
+    },
+    {
+      "slug": "ortodonti", "sort": 3, "image": "assets/img/seffaf-plak.jpg",
+      "tr": {
+        "name": "Ortodonti", "short": "Şeffaf plak",
+        "summary": "Çapraşık dişler tel ya da şeffaf plakla, aylara yayılan küçük adımlarla düzeltilir.",
+        "body": "Ortodontide dişler her seferinde çok küçük bir mesafe hareket eder. Şeffaf plak tedavisinde bu hareketi, sırayla takılan ve çıkarılabilen plaklar sağlar. Plaklar yemek ve fırçalama dışında günde yaklaşık 20–22 saat takılır. Düzenli takılmadığında plan aksar.\n\nBaşka şehirde yaşayan hastalar için şeffaf plağı izlemek tele göre daha kolaydır. Plakların bir bölümünü yanınızda götürürsünüz, ara kontrolleri görüntülü yaparız. Her diş dizilimi plakla düzeltilemez. Böyle durumlarda tel tedavisini ve yaşadığınız şehirde bir ortodonti uzmanını öneririz.",
+        "trips": "2–3 seyahat", "stay": "Her gelişte 2–3 gün",
+        "stops": [
+          { "t": "Online ön görüşme", "w": "Evinizden", "img": "assets/img/online-gorusme.jpg" },
+          { "t": "Muayene, dijital ölçü", "w": "1. gün", "img": "assets/img/seffaf-plak-elde.jpg" },
+          { "t": "Tedavi planı", "w": "2. gün", "img": "assets/img/dijital-rontgen.jpg" },
+          { "t": "İlk plaklar", "w": "2. gelişte", "img": "assets/img/seffaf-plak.jpg" },
+          { "t": "Plak değişimi", "w": "1–2 haftada bir, evde", "img": "assets/img/gulusunu-gor.jpg" },
+          { "t": "Ara kontrol", "w": "6–8 haftada bir, görüntülü", "img": "assets/img/hekim-rontgen-anlatimi.jpg" },
+          { "t": "Pekiştirme plağı", "w": "Tedavi sonunda", "img": "assets/img/gulus.jpg" }
+        ]
+      },
+      "en": {
+        "name": "Orthodontics", "short": "Clear aligners",
+        "summary": "Crowded teeth are straightened with braces or clear aligners, in small steps spread over months.",
+        "body": "In orthodontics teeth move a very small distance at a time. With clear aligners this movement comes from a series of removable trays worn in order. You wear them for about 20 to 22 hours a day, taking them out to eat and brush. If they are not worn regularly, the plan falls behind.\n\nFor patients who live elsewhere, aligners are easier to follow than braces. You take a set of trays home and we do the interim checks by video. Not every case can be corrected with aligners. When it cannot, we recommend braces and an orthodontist in your own city.",
+        "trips": "2–3 trips", "stay": "2–3 days each time",
+        "stops": [
+          { "t": "Online consultation", "w": "From home" },
+          { "t": "Exam and digital scan", "w": "Day 1" },
+          { "t": "Treatment plan", "w": "Day 2" },
+          { "t": "First aligners", "w": "Second trip" },
+          { "t": "Changing trays", "w": "Every 1–2 weeks, at home" },
+          { "t": "Interim checks", "w": "Every 6–8 weeks, by video" },
+          { "t": "Retainer", "w": "At the end" }
+        ]
+      }
+    },
+    {
+      "slug": "endodonti", "sort": 4, "image": "assets/img/kanal-rontgeni.jpg",
+      "tr": {
+        "name": "Endodonti", "short": "Kanal tedavisi",
+        "summary": "İltihaplanan diş özü temizlenir ve kanallar doldurulur, dişiniz çekilmeden ağzınızda kalır.",
+        "body": "Çürük ya da darbe dişin içindeki sinir ve damar dokusuna ulaştığında ağrı, şişlik ve sıcak-soğuk hassasiyeti başlar. Kanal tedavisinde bu doku çıkarılır, kanallar temizlenip şekillendirilir ve sızdırmaz biçimde doldurulur. İşlem lokal anesteziyle yapılır.\n\nTedavi çoğu dişte bir ya da iki seansta tamamlanır. Kanalları ince ve eğri olan dişlerde mikroskop kullanırız. Kanal tedavisi gören arka dişler kırılmaya daha yatkın olduğu için üzerine genellikle kron önerilir. Yüzünüze yayılan şişlik, ateş ya da yutma güçlüğü varsa seyahati beklemeyin, bulunduğunuz yerde acil servise başvurun.",
+        "trips": "1 seyahat", "stay": "3–5 gün",
+        "stops": [
+          { "t": "Online ön görüşme", "w": "Evinizden", "img": "assets/img/online-gorusme.jpg" },
+          { "t": "Muayene ve röntgen", "w": "1. gün", "img": "assets/img/kanal-rontgeni.jpg" },
+          { "t": "Lokal anestezi", "w": "1. gün", "img": "assets/img/muayene-odasi.jpg" },
+          { "t": "Kanalların temizlenmesi", "w": "1. gün", "img": "assets/img/tedavi-ani.jpg" },
+          { "t": "Kanal dolgusu", "w": "1. ya da 2. seans", "img": "assets/img/cerrahi-set.jpg" },
+          { "t": "Dolgu ya da kron", "w": "3.–4. gün", "img": "assets/img/olcu-modelleri.jpg" },
+          { "t": "Kontrol röntgeni", "w": "Dönüşten önce", "img": "assets/img/dijital-rontgen.jpg" }
+        ]
+      },
+      "en": {
+        "name": "Endodontics", "short": "Root canal",
+        "summary": "The inflamed pulp is removed and the canals are sealed, so your own tooth can stay in place.",
+        "body": "When decay or an injury reaches the nerve and blood vessels inside a tooth, pain, swelling and sensitivity to hot and cold begin. In root canal treatment this tissue is removed, the canals are cleaned and shaped, then sealed. It is done under local anaesthetic.\n\nMost teeth are finished in one or two sessions. We use a microscope when the canals are narrow or curved. Back teeth are more likely to break after root canal treatment, so a crown is usually advised. If you have swelling spreading across your face, a fever or trouble swallowing, do not wait for a trip. Go to an emergency department where you are.",
+        "trips": "1 trip", "stay": "3–5 days",
+        "stops": [
+          { "t": "Online consultation", "w": "From home" },
+          { "t": "Exam and X-ray", "w": "Day 1" },
+          { "t": "Local anaesthetic", "w": "Day 1" },
+          { "t": "Cleaning the canals", "w": "Day 1" },
+          { "t": "Sealing the canals", "w": "Session 1 or 2" },
+          { "t": "Filling or crown", "w": "Day 3–4" },
+          { "t": "Control X-ray", "w": "Before you leave" }
+        ]
+      }
+    },
+    {
+      "slug": "periodontoloji", "sort": 5, "image": "assets/img/dis-eti-aletleri.jpg",
+      "tr": {
+        "name": "Periodontoloji", "short": "Diş eti",
+        "summary": "Kanayan, çekilen ya da şişen diş etleri tedavi edilir, çünkü diğer bütün tedaviler sağlam diş etine dayanır.",
+        "body": "Fırçalarken kanama çoğu zaman diş eti iltihabının ilk işaretidir. Erken dönemde diş taşı temizliği ve doğru fırçalama yeterli olur. İltihap kemiğe ilerlediğinde diş eti altındaki kök yüzeyleri temizlenir, gerekirse cerrahi tedavi planlanır.\n\nDiş eti sağlığı, implantın ve kaplamaların ömrünü de belirler. Bu nedenle estetik ya da implant için gelen her hastada önce diş etlerini ölçer, gerekiyorsa tedaviye buradan başlarız. Sigara iyileşmeyi yavaşlatır, bırakmanız ya da azaltmanız sonucu doğrudan etkiler.",
+        "trips": "1 seyahat", "stay": "2–4 gün",
+        "stops": [
+          { "t": "Online ön görüşme", "w": "Evinizden", "img": "assets/img/online-gorusme.jpg" },
+          { "t": "Diş eti ölçümü", "w": "1. gün", "img": "assets/img/dis-eti-aletleri.jpg" },
+          { "t": "Röntgen", "w": "1. gün", "img": "assets/img/dijital-rontgen.jpg" },
+          { "t": "Diş taşı temizliği", "w": "1. gün", "img": "assets/img/tedavi-ani.jpg" },
+          { "t": "Kök yüzeyi temizliği", "w": "2. gün", "img": "assets/img/cerrahi-set.jpg" },
+          { "t": "Fırçalama eğitimi", "w": "3. gün", "img": "assets/img/dis-fircalari.jpg" },
+          { "t": "Kontrol", "w": "4–6 hafta sonra, görüntülü", "img": "assets/img/gulusunu-gor.jpg" }
+        ]
+      },
+      "en": {
+        "name": "Periodontology", "short": "Gum care",
+        "summary": "Bleeding, receding or swollen gums are treated, because every other treatment depends on healthy gums.",
+        "body": "Bleeding while brushing is often the first sign of gum inflammation. In the early stage, removing tartar and brushing correctly is enough. When the inflammation reaches the bone, the root surfaces under the gum are cleaned and surgery is planned if needed.\n\nHealthy gums also decide how long implants and crowns last. So we measure the gums of every patient who comes for cosmetic work or an implant, and start there if needed. Smoking slows healing, and stopping or cutting down has a direct effect on the result.",
+        "trips": "1 trip", "stay": "2–4 days",
+        "stops": [
+          { "t": "Online consultation", "w": "From home" },
+          { "t": "Gum measurement", "w": "Day 1" },
+          { "t": "X-ray", "w": "Day 1" },
+          { "t": "Tartar removal", "w": "Day 1" },
+          { "t": "Root surface cleaning", "w": "Day 2" },
+          { "t": "Brushing lesson", "w": "Day 3" },
+          { "t": "Check-up", "w": "After 4–6 weeks, by video" }
+        ]
+      }
+    }
+  ],
+  "doctors": [
+    {
+      "sort": 1, "name": "Uzm. Dt. Defne Kutlay", "photo": "assets/img/hekim-3.jpg", "unit_slug": "ortodonti",
+      "tr": { "title": "Ortodonti Uzmanı", "bio": "Erişkinlerde şeffaf plak tedavisi yapar. Uzaktaki hastalarının ara kontrollerini görüntülü görüşmeyle yürütür.", "langs": "Türkçe, İngilizce" },
+      "en": { "title": "Orthodontist", "bio": "Treats adults with clear aligners and follows patients who live elsewhere through video check-ups.", "langs": "Turkish, English" }
+    },
+    {
+      "sort": 2, "name": "Dr. Dt. Selin Tunaboylu", "photo": "assets/img/hekim-2.jpg", "unit_slug": "estetik-dis-hekimligi",
+      "tr": { "title": "Protetik Diş Tedavisi Uzmanı", "bio": "Lamina, kron ve gülüş tasarımıyla ilgilenir. Tasarımı önce ağızda dener, dişe en az dokunan seçenekten başlar.", "langs": "Türkçe, İngilizce, Almanca" },
+      "en": { "title": "Prosthodontist", "bio": "Works on veneers, crowns and smile design. She tries the design in the mouth first and starts with the least invasive option.", "langs": "Turkish, English, German" }
+    },
+    {
+      "sort": 3, "name": "Uzm. Dt. Emir Taşkale", "photo": "assets/img/hekim-1.jpg", "unit_slug": "implantoloji",
+      "tr": { "title": "Ağız, Diş ve Çene Cerrahisi Uzmanı", "bio": "İmplant planlaması ve gömülü diş cerrahisi üzerine çalışır. Tomografiyi hastasıyla birlikte inceler, seçenekleri tek tek anlatır.", "langs": "Türkçe, İngilizce, Arapça" },
+      "en": { "title": "Oral and Maxillofacial Surgeon", "bio": "Works on implant planning and impacted teeth. He goes through the scan with each patient and explains the options one by one.", "langs": "Turkish, English, Arabic" }
+    },
+    {
+      "sort": 4, "name": "Uzm. Dt. Aylin Sezgen", "photo": "assets/img/hekim-5.jpg", "unit_slug": "periodontoloji",
+      "tr": { "title": "Periodontoloji Uzmanı", "bio": "Diş eti hastalıkları ve implant çevresi bakımıyla ilgilenir. Her hastasına evde uygulayacağı bir bakım planı yazar.", "langs": "Türkçe, İngilizce" },
+      "en": { "title": "Periodontist", "bio": "Treats gum disease and looks after the tissue around implants. She writes a home care plan for each patient.", "langs": "Turkish, English" }
+    },
+    {
+      "sort": 5, "name": "Uzm. Dt. Timur Akınay", "photo": "assets/img/hekim-4.jpg", "unit_slug": "endodonti",
+      "tr": { "title": "Endodonti Uzmanı", "bio": "Mikroskopla kanal tedavisi yapar, daha önce yapılmış kanal tedavilerini yeniler.", "langs": "Türkçe, İngilizce, Rusça" },
+      "en": { "title": "Endodontist", "bio": "Performs root canal treatment under a microscope and redoes earlier root canals.", "langs": "Turkish, English, Russian" }
+    }
+  ],
+  "gallery": [
+    { "sort": 1, "kind": "video", "src": "assets/video/tanitim.mp4", "poster": "assets/video/tanitim.jpg",
+      "tr": { "title": "Tanıtım filmi", "text": "Kliniği, tedavi duraklarını ve Antalya’yı anlatan kısa film." },
+      "en": { "title": "Introduction film", "text": "A short film about the clinic, the treatment stops and Antalya." } },
+    { "sort": 2, "kind": "photo", "src": "assets/img/muayene-odasi.jpg", "poster": "",
+      "tr": { "title": "Muayene odası", "text": "Gün ışığı alan, tek kişilik tedavi odası." },
+      "en": { "title": "Treatment room", "text": "A private treatment room with daylight." } },
+    { "sort": 3, "kind": "photo", "src": "assets/img/karsilama.jpg", "poster": "",
+      "tr": { "title": "Karşılama", "text": "Randevu ve konaklama planınızı burada konuşuruz." },
+      "en": { "title": "Reception", "text": "Where we go over your appointments and accommodation." } },
+    { "sort": 4, "kind": "photo", "src": "assets/img/yat-limani.jpg", "poster": "",
+      "tr": { "title": "Kaleiçi Yat Limanı", "text": "Klinikten yürüyerek inilen eski liman." },
+      "en": { "title": "Kaleiçi Marina", "text": "The old harbour, a short walk down from the clinic." } },
+    { "sort": 5, "kind": "photo", "src": "assets/img/dijital-rontgen.jpg", "poster": "",
+      "tr": { "title": "Dijital röntgen", "text": "Hekiminiz görüntüyü tablette açar, üzerinde göstererek anlatır." },
+      "en": { "title": "Digital X-ray", "text": "Your dentist opens the image on a tablet and explains it point by point." } },
+    { "sort": 6, "kind": "photo", "src": "assets/img/panoramik-rontgen.jpg", "poster": "",
+      "tr": { "title": "Görüntüleme odası", "text": "Çene kemiğini üç boyutlu gösteren tomografi cihazı." },
+      "en": { "title": "Imaging room", "text": "The scanner that shows the jawbone in three dimensions." } },
+    { "sort": 7, "kind": "photo", "src": "assets/img/gulusunu-gor.jpg", "poster": "",
+      "tr": { "title": "Son kontrol", "text": "Tedavi bitince ilk bakılan yer ayna." },
+      "en": { "title": "Final check", "text": "The mirror is the first thing everyone asks for." } },
+    { "sort": 8, "kind": "photo", "src": "assets/img/olcu-modelleri.jpg", "poster": "",
+      "tr": { "title": "Ölçü modelleri ve renk skalası", "text": "Kronun rengi ve biçimi bu örneklerle seçilir." },
+      "en": { "title": "Models and shade guide", "text": "Used to choose the colour and shape of a crown." } },
+    { "sort": 9, "kind": "photo", "src": "assets/img/cerrahi-set.jpg", "poster": "",
+      "tr": { "title": "Cerrahi set", "text": "Her hasta için ayrı açılan steril alet paketi." },
+      "en": { "title": "Surgical set", "text": "A sterile pack opened separately for each patient." } },
+    { "sort": 10, "kind": "photo", "src": "assets/img/kaleici-sokak.jpg", "poster": "",
+      "tr": { "title": "Kaleiçi sokakları", "text": "Randevu aralarında gezebileceğiniz taş evli sokaklar." },
+      "en": { "title": "Streets of Kaleiçi", "text": "Old stone houses to walk past between appointments." } },
+    { "sort": 11, "kind": "photo", "src": "assets/img/seffaf-cene-modeli.jpg", "poster": "",
+      "tr": { "title": "Şeffaf çene modeli", "text": "İmplantın kemikteki yerini hastalarımıza bu modelle gösteririz." },
+      "en": { "title": "Clear jaw model", "text": "We use it to show patients where an implant sits in the bone." } },
+    { "sort": 12, "kind": "photo", "src": "assets/img/falezler.jpg", "poster": "",
+      "tr": { "title": "Antalya falezleri", "text": "Şehrin denize dik inen kayalıkları." },
+      "en": { "title": "The cliffs of Antalya", "text": "Where the city drops straight into the sea." } }
+  ],
+  "articles": [
+    {
+      "slug": "seffaf-plak-mi-tel-mi", "date": "2026-12-20", "cover": "assets/img/seffaf-plak-elde.jpg", "published": true,
+      "tr": {
+        "title": "Şeffaf plak mı, tel mi?",
+        "excerpt": "İkisi de dişleri düzeltir ama günlük hayata farklı yansır. Hangisinin size uyduğunu anlamak için bakılacak noktalar.",
+        "category": "Ortodonti", "tags": ["şeffaf plak", "tel tedavisi", "ortodonti"],
+        "body": "İkisi de aynı işi yapar: dişe küçük ve sürekli bir kuvvet uygulayarak onu yavaşça yeni yerine taşır. Fark, bu kuvvetin nasıl verildiğinde ve tedavinin gününüze nasıl yansıdığındadır.\n\n## Şeffaf plak ne zaman iyi bir seçenek?\n\n- Çapraşıklık hafif ya da orta düzeydeyse\n- Plağı günde 20–22 saat takacak düzeni kurabiliyorsanız\n- Sık kontrole gelemeyecek kadar uzakta yaşıyorsanız\n\nPlak yemekte çıkarılır, dişler rahatça fırçalanır. Öte yandan takılmayan plak iş görmez, yani sonuç büyük ölçüde sizin düzeninize bağlıdır.\n\n## Tel ne zaman öne çıkar?\n\n- Dişlerin uzun mesafe taşınması ya da kökünden döndürülmesi gerekiyorsa\n- Çene ilişkisini etkileyen bir kapanış sorunu varsa\n- Plağı düzenli takamayacağınızı düşünüyorsanız\n\nTel dişe sabittir, takmayı unutamazsınız. Buna karşılık temizliği daha çok emek ister, sert ve yapışkan yiyeceklerden uzak durmak gerekir.\n\n## Karar nasıl verilir?\n\n1. Muayene, fotoğraf ve röntgenle diş ve çene ilişkisi incelenir.\n2. İki seçeneğin süresi, kontrol sıklığı ve maliyeti yan yana konur.\n3. Günlük düzeninize uyan ve hedefe ulaştıran yöntem birlikte seçilir.\n\nHangisini seçerseniz seçin, tedavinin sonunda pekiştirme plağı kullanmanız gerekir. Kullanılmazsa dişler zamanla eski yerine dönebilir."
+      },
+      "en": {
+        "title": "Clear aligners or braces?",
+        "excerpt": "Both straighten teeth, but they fit into daily life differently. What to look at when deciding which one suits you.",
+        "category": "Orthodontics", "tags": ["clear aligners", "braces", "orthodontics"],
+        "body": "Both do the same job: they apply a small, steady force to a tooth and move it slowly to a new position. The difference is how that force is applied and what the treatment means for your day.\n\n## When are aligners a good option?\n\n- When crowding is mild or moderate\n- When you can keep a routine of wearing them 20 to 22 hours a day\n- When you live too far away for frequent visits\n\nAligners come out for meals and you can brush normally. On the other hand, a tray that is not worn does nothing, so the result depends largely on your routine.\n\n## When do braces come first?\n\n- When teeth have to travel a long way or rotate from the root\n- When there is a bite problem that affects how the jaws meet\n- When you doubt you would wear aligners regularly\n\nBraces are fixed, so you cannot forget them. In return they take more effort to clean, and hard or sticky food is best avoided.\n\n## How is the decision made?\n\n1. The teeth and jaws are assessed with an examination, photographs and X-rays.\n2. The length, check-up frequency and cost of both options are set side by side.\n3. You choose together the method that reaches the goal and fits your routine.\n\nWhichever you choose, you will need a retainer at the end. Without one, teeth can drift back over time."
+      }
+    },
+    {
+      "slug": "implant-sonrasi-ilk-hafta", "date": "2026-12-15", "cover": "assets/img/dis-fircalari.jpg", "published": true,
+      "tr": {
+        "title": "İmplant sonrası ilk hafta: ne yapmalı, ne yapmamalı?",
+        "excerpt": "Şişlik ne zaman geçer, diş ne zaman fırçalanır, hangi durumda hekim aranır? İlk yedi günün kısa rehberi.",
+        "category": "Diş Tedavisi", "tags": ["implant", "iyileşme", "ağız bakımı"],
+        "body": "İmplant yerleştirildikten sonraki ilk hafta, iyileşmenin en hassas dönemidir. Biraz ağrı, şişlik ve hafif kanama beklenir. Aşağıdaki öneriler geneldir. Hekiminizin size verdiği yazılı talimat her zaman bu yazıdan önce gelir.\n\n## İlk 24 saat\n\n- Hekiminizin yerleştirdiği gazlı beze yavaşça ısırarak baskı yapın.\n- Yanağınıza dışarıdan, aralıklarla soğuk uygulayın.\n- Ağzınızı çalkalamayın, tükürmeyin, pipet kullanmayın. Bunlar pıhtıyı yerinden oynatabilir.\n- Yumuşak ve serin besinler yiyin, sıcak içeceklerden kaçının.\n\n## 2. ve 3. gün\n\nŞişlik genellikle ikinci ve üçüncü günde en belirgin hâlini alır, sonra azalmaya başlar. Diğer dişlerinizi fırçalamaya devam edin ama hekiminiz izin verene kadar implant bölgesine fırça değdirmeyin. Ağrı kesicinizi size söylendiği gibi kullanın.\n\n## 4. günden haftanın sonuna\n\n1. Yumuşak gıdalardan yavaş yavaş normal beslenmeye geçin, implant tarafıyla çiğnemeyin.\n2. Ağır sporu ve ağır kaldırmayı ilk hafta erteleyin.\n3. Sigara içmeyin. Sigara iyileşmeyi geciktirir ve implantın kaybedilme riskini artırır.\n4. Dikiş kontrolünüzü ve dönüş gününüzü hekiminizle netleştirin.\n\n## Hemen hekiminizi arayın\n\n- Baskıya rağmen durmayan kanama\n- 38 °C’nin üzerinde ateş\n- Üçüncü günden sonra azalmak yerine artan ağrı ya da şişlik\n- Geçmeyen uyuşukluk\n\nNefes almakta ya da yutmakta zorlanıyorsanız beklemeyin, en yakın acil servise gidin.\n\nBu yazı hazırlanırken Guy’s and St Thomas’ NHS ve McGill Üniversitesi’nin hasta bilgilendirme sayfalarından yararlanıldı."
+      },
+      "en": {
+        "title": "The first week after an implant: what to do and what to avoid",
+        "excerpt": "When does the swelling go down, when can you brush, and when should you call the dentist? A short guide to the first seven days.",
+        "category": "Dental Treatment", "tags": ["implant", "healing", "oral care"],
+        "body": "The first week after an implant is placed is the most delicate part of healing. Some pain, swelling and light bleeding are expected. The advice below is general. The written instructions your dentist gives you always come before this article.\n\n## The first 24 hours\n\n- Bite gently on the gauze your dentist has placed.\n- Hold something cold against the outside of your cheek, on and off.\n- Do not rinse, spit or use a straw. These can disturb the clot.\n- Eat soft, cool food and avoid hot drinks.\n\n## Days 2 and 3\n\nSwelling is usually at its most visible on the second and third day, then starts to go down. Keep brushing your other teeth, but keep the brush away from the implant area until your dentist says otherwise. Take your painkillers as you were told.\n\n## Day 4 to the end of the week\n\n1. Move slowly from soft food back to normal meals, and do not chew on the implant side.\n2. Leave hard exercise and heavy lifting for after the first week.\n3. Do not smoke. Smoking delays healing and raises the risk of losing the implant.\n4. Agree on your stitch check and travel date with your dentist.\n\n## Call your dentist straight away\n\n- Bleeding that does not stop with pressure\n- A temperature above 38 °C\n- Pain or swelling that gets worse after the third day\n- Numbness that does not go away\n\nIf you have trouble breathing or swallowing, do not wait. Go to the nearest emergency department.\n\nThis article draws on patient information from Guy’s and St Thomas’ NHS and McGill University."
+      }
+    },
+    {
+      "slug": "dis-tedavisi-icin-seyahat", "date": "2026-12-10", "cover": "assets/img/antalya-kiyi.jpg", "published": true,
+      "tr": {
+        "title": "Diş tedavisi için yola çıkmadan önce sorulacak 7 soru",
+        "excerpt": "Bilet almadan önce kliniğe ne sormalı, hangi belgeleri istemeli, hangi işaretlerde durmalı?",
+        "category": "Sağlık Turizmi", "tags": ["sağlık turizmi", "seyahat", "tedavi planı"],
+        "body": "Başka bir şehirde ya da ülkede diş tedavisi yaptırmak iyi planlandığında kolaylık sağlar. Kötü planlandığında ise en zor kısmı eve döndükten sonra başlar. Bilet almadan önce kliniğe şu yedi soruyu sorun.\n\n## Yedi soru\n\n1. Tedavimi kim yapacak? Hekimin adını, uzmanlık alanını ve kayıtlı olduğu meslek kuruluşunu öğrenin.\n2. Kesin plan ne zaman belli olacak? Fotoğrafa bakılarak yapılan plan ancak taslaktır. Son karar muayeneden sonra verilmelidir.\n3. Başka hangi seçeneklerim var? Dişe daha az dokunan bir yöntem olup olmadığını ve hiçbir şey yapmazsanız ne olacağını sorun.\n4. Kaç gün kalmalıyım, kaç kez gelmeliyim? İmplant gibi tedaviler çoğunlukla iki seyahat ister. Dönüş biletinizi son kontrolden sonraya alın.\n5. Bir sorun çıkarsa ne olacak? Ek işlemin, yeni uçuşun ve konaklamanın masrafını kimin karşılayacağını yazılı isteyin.\n6. Eve dönünce kontrolümü kim yapacak? Yaşadığınız yerdeki diş hekiminize planınızdan önceden söz edin.\n7. Hangi belgeleri alacağım? Röntgenlerinizi, kullanılan malzemelerin bilgisini ve varsa implant kartınızı yanınızda götürün.\n\n## Şu işaretlerde durun\n\n- Karar vermeniz için acele ettiriliyorsanız\n- Olası sorunlardan hiç söz edilmiyorsa\n- Fiyat ve kapsam yazılı verilmiyorsa\n\nİyi bir klinik bu soruların hiçbirinden rahatsız olmaz.\n\nBu yazı hazırlanırken İngiltere’deki Genel Diş Hekimliği Konseyi’nin (GDC) ve NHS’in yurt dışında tedavi rehberlerinden yararlanıldı."
+      },
+      "en": {
+        "title": "7 questions to ask before you travel for dental treatment",
+        "excerpt": "What to ask the clinic before you buy a ticket, which documents to request, and when to stop.",
+        "category": "Health Tourism", "tags": ["health tourism", "travel", "treatment plan"],
+        "body": "Dental treatment in another city or country can make life easier when it is well planned. When it is not, the hardest part starts after you get home. Ask the clinic these seven questions before you buy a ticket.\n\n## Seven questions\n\n1. Who will treat me? Get the dentist’s name, field and the professional body they are registered with.\n2. When will the plan be final? A plan based on photographs is only a draft. The final decision should follow an examination.\n3. What are my other options? Ask whether there is a less invasive method, and what happens if you do nothing.\n4. How many days and how many trips? Treatments such as implants usually need two. Book your return for after the final check.\n5. What if something goes wrong? Ask for it in writing: who pays for further treatment, flights and accommodation.\n6. Who will check me at home? Tell your own dentist about the plan in advance.\n7. Which documents will I receive? Take home your X-rays, details of the materials used and your implant card if you have one.\n\n## Stop if you notice\n\n- Pressure to decide quickly\n- No mention of possible complications\n- No written price or scope\n\nA good clinic will not mind any of these questions.\n\nThis article draws on guidance from the General Dental Council (GDC) and the NHS on having treatment abroad."
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Supabase'in ücretsiz planı, az kullanılan projeyi yaklaşık bir hafta sonra uykuya alır.
+# Belgelerine göre uyanık kalması için her gün birkaç veritabanı isteği gerekir.
+# Bu iş günde 4 kez, her seferinde birkaç küçük okuma yapar. Vize sitesi de aynı
+# veritabanını kullandığı için onu da uyanık tutar.
+# Not: GitHub, 60 gün hiç değişiklik olmayan depolarda zamanlanmış işleri durdurur.
+name: Supabase uyanık tut
+on:
+  schedule:
+    - cron: "23 4,10,16,21 * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  istek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Veritabanından birkaç küçük okuma yap
+        run: |
+          ADRES="https://ncjisnkgqdhjefdgghwy.supabase.co/rest/v1"
+          ANAHTAR="sb_publishable_4qotW4Ljqt6KvRbpi9mccA_WV-y3iz2"
+          hata=0
+          for tablo in final_pages final_units final_doctors final_gallery final_articles; do
+            kod=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$ADRES/$tablo?select=updated_at&limit=5" -H "apikey: $ANAHTAR")
+            echo "$tablo: $kod"
+            [ "$kod" = "200" ] || hata=1
+            sleep 3
+          done
+          exit $hata

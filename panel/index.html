@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yönetim Paneli | Gülüş Rotası</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#052d1f">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../assets/css/panel.css">
+</head>
+<body>
+<main class="giris" id="giris" hidden>
+  <form id="giris-form" class="giris-kart">
+    <p class="giris-marka">Gülüş Rotası</p>
+    <h1>Yönetim paneli</h1>
+    <label for="kullanici">Kullanıcı adı</label>
+    <input id="kullanici" name="kullanici" type="text" inputmode="email" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="E-posta adresin" required>
+    <label for="parola">Parola</label>
+    <div class="parola"><input id="parola" name="parola" type="password" autocomplete="current-password" required><button type="button" id="goster">Göster</button></div>
+    <p class="giris-hata" id="giris-hata" role="alert" hidden></p>
+    <button class="birincil" type="submit">Giriş yap</button>
+    <a href="../index.html">Siteye dön</a>
+  </form>
+</main>
+
+<div class="panel" id="panel" hidden>
+  <aside class="yan">
+    <p class="yan-marka">Gülüş Rotası<span>Yönetim paneli</span></p>
+    <nav id="menu" aria-label="Panel menüsü"></nav>
+    <div class="yan-alt"><span id="kim"></span><a href="../index.html" target="_blank" rel="noopener">Siteyi aç</a><button type="button" id="cikis">Çıkış yap</button></div>
+  </aside>
+  <button type="button" class="yan-dugme" id="yan-dugme">Menü</button>
+  <main class="icerik" id="icerik"></main>
+</div>
+
+<div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+<dialog class="soru" id="soru"><form method="dialog"><h2>Emin misin?</h2><p></p><div><button class="ikincil" value="hayir">Vazgeç</button><button class="tehlike" value="evet">Evet</button></div></form></dialog>
+
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/render.js"></script>
+<script src="../assets/js/panel.js"></script>
+</body>
+</html>
