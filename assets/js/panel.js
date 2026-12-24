@@ -353,7 +353,7 @@
   $('#giris-form').onsubmit = async (e) => {
     e.preventDefault(); const f = e.target, err = $('#giris-hata'), b = $('button[type=submit]', f); err.hidden = true;
     const user = f.elements.kullanici.value.trim();
-    if (!user.includes('@')) { err.textContent = 'Kullanıcı adın, panele kayıtlı e-posta adresindir.'; err.hidden = false; f.elements.kullanici.focus(); return; }
+    if (!user.includes('@')) { err.textContent = 'Kullanıcı adı kutusuna e-posta adresinin tamamını yaz.'; err.hidden = false; f.elements.kullanici.focus(); return; }
     b.disabled = true; b.textContent = 'Giriş yapılıyor…';
     try { await api.login(user, f.elements.parola.value); await enter(); } catch (x) {
       err.textContent = x.status === 400 ? 'Kullanıcı adı ya da parola hatalı.' : x.status === 429 ? 'Çok fazla deneme yapıldı. Birkaç dakika sonra yeniden dene.' : /fetch/i.test(x.message) ? 'Veritabanına ulaşılamadı. İnternet bağlantını kontrol et. Sorun sürerse Supabase projesi uykuya geçmiş olabilir.' : x.message;
