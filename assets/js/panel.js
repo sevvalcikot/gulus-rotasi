@@ -102,6 +102,7 @@
   let dirty = false, seq = 0;
   const siteFile = (slug, lang) => (lang === 'en' ? '../en/' : '../') + GR.PAGES.find((p) => p.slug === slug)[lang];
   const pic = (p) => (!p ? '' : /^(https?:|data:|blob:)/.test(p) ? p : '../' + p.replace(/^assets\/img\/([^/]+\.jpe?g)$/, 'assets/img/s/$1'));
+  const day = (d) => (d ? new Date(d + 'T12:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
   const when = (d) => (d ? new Date(d).toLocaleString('tr-TR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '');
   const slugify = (x) => String(x || '').toLocaleLowerCase('tr').replace(/[çğıöşü]/g, (c) => ({ ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' }[c])).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60).replace(/-+$/, '');
 
@@ -228,7 +229,7 @@
   const listView = (k) => {
     const d = KINDS[k], rows = db[d.key], move = k !== 'makaleler';
     return `<div class="bas-satir"><h1>${d.title}</h1><a class="birincil" href="#${k}/yeni">${d.add}</a></div>
-      <div class="kart"><table class="liste">${rows.length ? `<tbody>${rows.map((r, i) => `<tr data-id="${r.id}"><td class="kucuk-gorsel">${r.kind === 'video' ? (r.poster ? `<img src="${esc(pic(r.poster))}" alt="">` : '<span>Video</span>') : `<img src="${esc(pic(r[d.pic]))}" alt="" loading="lazy">`}</td><td><a href="#${k}/${r.id}"><b>${esc(d.name(r) || 'Adsız')}</b></a><small>${esc(d.sub(r))}</small></td><td class="soluk">${k === 'makaleler' ? `${esc(r.date)}${r.published ? '' : '<br><b class="taslak">Taslak</b>'}` : when(r.updated_at)}</td><td class="sag">${move ? `<button class="kucuk" data-tasi="-1" ${i ? '' : 'disabled'} title="Yukarı taşı">↑</button><button class="kucuk" data-tasi="1" ${i < rows.length - 1 ? '' : 'disabled'} title="Aşağı taşı">↓</button> ` : ''}<button class="kucuk" data-sil>Sil</button> <a class="birincil" href="#${k}/${r.id}">Düzenle</a></td></tr>`).join('')}</tbody>` : '<tbody><tr><td class="soluk">Henüz kayıt yok. Sağ üstteki düğmeyle ekleyebilirsin.</td></tr></tbody>'}</table></div>`;
+      <div class="kart"><table class="liste">${rows.length ? `<tbody>${rows.map((r, i) => `<tr data-id="${r.id}"><td class="kucuk-gorsel">${r.kind === 'video' ? (r.poster ? `<img src="${esc(pic(r.poster))}" alt="">` : '<span>Video</span>') : `<img src="${esc(pic(r[d.pic]))}" alt="" loading="lazy">`}</td><td><a href="#${k}/${r.id}"><b>${esc(d.name(r) || 'Adsız')}</b></a><small>${esc(d.sub(r))}</small></td><td class="soluk">${k === 'makaleler' ? `${day(r.date)}${r.published ? '' : '<br><b class="taslak">Taslak</b>'}` : when(r.updated_at)}</td><td class="sag">${move ? `<button class="kucuk" data-tasi="-1" ${i ? '' : 'disabled'} title="Yukarı taşı">↑</button><button class="kucuk" data-tasi="1" ${i < rows.length - 1 ? '' : 'disabled'} title="Aşağı taşı">↓</button> ` : ''}<button class="kucuk" data-sil>Sil</button> <a class="birincil" href="#${k}/${r.id}">Düzenle</a></td></tr>`).join('')}</tbody>` : '<tbody><tr><td class="soluk">Henüz kayıt yok. Sağ üstteki düğmeyle ekleyebilirsin.</td></tr></tbody>'}</table></div>`;
   };
   const listBind = (k) => (root) => {
     const d = KINDS[k];
