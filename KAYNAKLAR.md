@@ -50,6 +50,10 @@ Hepsi [Pexels](https://www.pexels.com) lisansıyla ücretsiz kullanılabilen fot
 - General Dental Council, yurt dışında diş tedavisi: https://www.gdc-uk.org/standards-guidance/information-for-patients-public/going-abroad-for-dental-treatment
 - NHS, yurt dışında tedavi kontrol listesi: https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/treatment-abroad-checklist/
 
+## Logo
+
+Bu proje için özgün olarak tasarlandı: dişin üstündeki pembe rota iki durağı bağlar ve gülümser. Fikirler ve çizim Claude ile hazırlandı, üç fikir arasından Şevval Çikot seçti.
+
 ## Araçlar
 
 - Claude (Anthropic) ile yapay zekâ desteği, tasarım ilkeleri için Impeccable skill'i

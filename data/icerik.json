@@ -10,7 +10,7 @@
       "address": { "tr": "Selçuk Mahallesi, Kaleiçi Yat Limanı yanı, 07100 Muratpaşa / Antalya", "en": "Selçuk Mahallesi, by Kaleiçi Marina, 07100 Muratpaşa / Antalya, Türkiye" },
       "hours": { "tr": "Pazartesi–Cumartesi, 09.00–19.00", "en": "Monday to Saturday, 09:00–19:00" },
       "map": "Kaleiçi Yat Limanı, Antalya",
-      "logo": "",
+      "logo": "assets/logo.svg",
       "logo_en": "",
       "favicon": "",
       "video": "assets/video/tanitim.mp4",

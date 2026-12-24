@@ -290,7 +290,7 @@
   V.ayarlar = () => {
     const s = siteRow(), row = { tr: {}, en: {} }; SITE_PAIRS.forEach((f) => { const v = s[f.k] || {}; row.tr[f.k] = v.tr; row.en[f.k] = v.en; });
     return `${bar('Site Ayarları', ['ozet', 'Genel Bakış'], [siteFile('anasayfa', 'tr'), siteFile('anasayfa', 'en')])}<form id="duzenle" class="kart form" autocomplete="off">
-      <h2>Kurumsal kimlik</h2>${picker('logo', s.logo, 'Logo', { alpha: true, hint: 'Yeşil zeminde görünecek. Arka planı saydam PNG ya da SVG yükle. Boş bırakılırsa kurum adı yazıyla görünür.' })}${picker('logo_en', s.logo_en, 'İngilizce sayfalar için logo (isteğe bağlı)', { alpha: true })}${picker('favicon', s.favicon, 'Site simgesi (favicon)', { alpha: true, hint: 'Logonun kare ve sade hâli. Tarayıcı sekmesinde çok küçük görünür.' })}
+      <h2>Kurumsal kimlik</h2>${picker('logo', s.logo, 'Logo', { alpha: true, hint: 'Başlıkta kurum adının soluna gelir. Yeşil zeminde duracağı için arka planı saydam PNG ya da SVG yükle.' })}${picker('logo_en', s.logo_en, 'İngilizce sayfalar için logo (isteğe bağlı)', { alpha: true })}${picker('favicon', s.favicon, 'Site simgesi (favicon)', { alpha: true, hint: 'Logonun kare ve sade hâli. Tarayıcı sekmesinde çok küçük görünür.' })}
       ${SITE_PAIRS.map((f) => pair(f, row)).join('')}
       <h2>İletişim ve slogan</h2><div class="tekler">${SITE_SINGLE.map(([k, l]) => { const n = ++seq; return `<div class="tek"><label for="a${n}">${l}</label>${input(k, s[k], `id="a${n}"`)}</div>`; }).join('')}</div>
       <h2>Anasayfadaki tanıtım videosu</h2>${picker('video', s.video, 'Video', { accept: 'video/mp4', addr: 'YouTube bağlantısı ya da dosya adresi' })}${picker('video_poster', s.video_poster, 'Video kapak görseli')}

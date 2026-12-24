@@ -151,7 +151,7 @@
     const to = { tr: (c.lang === 'en' ? '../' : '') + c.file(c.slug, 'tr') + q, en: (c.lang === 'en' ? '' : 'en/') + c.file(c.slug, 'en') + q };
     const logo = (c.lang === 'en' && c.site.logo_en) || c.site.logo;
     return `<div class="kap ust-ic">
-      <a class="marka" href="${c.file('anasayfa')}" aria-label="${esc(c.S('brand'))}, ${c.ui.home}">${logo ? `<img src="${esc(c.src(logo))}" alt="${esc(c.S('brand'))}">` : `<span class="marka-ad">${esc(c.S('brand'))}</span>`}<span class="slogan" lang="en">${esc(c.S('slogan'))}</span></a>
+      <a class="marka${logo ? ' logolu' : ''}" href="${c.file('anasayfa')}" aria-label="${esc(c.S('brand'))}, ${c.ui.home}">${logo ? `<img src="${esc(c.src(logo))}" alt="${esc(c.S('brand'))} logo${c.lang === 'en' ? '' : 'su'}">` : ''}<span class="marka-ad">${esc(c.S('brand'))}</span><span class="slogan" lang="en">${esc(c.S('slogan'))}</span></a>
       <nav class="menu" id="menu" aria-label="${c.ui.mainnav}"><ul>${items}</ul></nav>
       <div class="dil" role="group" aria-label="${c.ui.langnav}"><a href="${to.tr}" hreflang="tr" lang="tr"${c.lang === 'tr' ? ' aria-current="true"' : ''} title="Türkçe">TR</a><a href="${to.en}" hreflang="en" lang="en"${c.lang === 'en' ? ' aria-current="true"' : ''} title="English">EN</a></div>
       <button class="menu-dugme" type="button" aria-expanded="false" aria-controls="menu" data-menu data-ac="${c.ui.menu}" data-kapat="${c.ui.close}"><span class="menu-yazi">${c.ui.menu}</span><i aria-hidden="true"></i></button>

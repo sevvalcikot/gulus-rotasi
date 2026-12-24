@@ -28,7 +28,8 @@ for (const lang of ['tr', 'en']) {
 <meta name="theme-color" content="#0a6242">
 <link rel="alternate" hreflang="tr" href="${alt.tr}">
 <link rel="alternate" hreflang="en" href="${alt.en}">
-<link rel="icon" href="${o.favicon || b + 'assets/favicon.svg'}">
+<link rel="icon" href="${o.favicon || b + v('assets/favicon.svg')}">
+<link rel="apple-touch-icon" href="${b}assets/favicon-180.png">
 <link rel="preload" href="${b}assets/fonts/parkinsans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${b}assets/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${b}${v('assets/css/site.css')}">
@@ -55,7 +56,7 @@ for (const lang of ['tr', 'en']) {
 // Panel dosyalarının adresine sürüm damgası ekler: güncelleme tarayıcı önbelleğine takılmasın
 const panel = path.join(root, 'panel/index.html');
 let ph = fs.readFileSync(panel, 'utf8');
-for (const f of ['assets/css/panel.css', 'assets/js/config.js', 'assets/js/render.js', 'assets/js/panel.js']) {
+for (const f of ['assets/favicon.svg', 'assets/css/panel.css', 'assets/js/config.js', 'assets/js/render.js', 'assets/js/panel.js']) {
   ph = ph.replace(new RegExp('\\.\\./' + f.replace(/\./g, '\\.') + '(\\?v=\\w+)?"'), '../' + v(f) + '"');
 }
 fs.writeFileSync(panel, ph);
