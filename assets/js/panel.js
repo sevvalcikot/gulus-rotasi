@@ -367,7 +367,10 @@
   $('#yan-dugme').onclick = () => document.body.classList.toggle('yan-acik');
 
   (async () => {
-    if (api.session()) { try { await enter(); return; } catch (e) { console.warn(e); } }
+    if (api.session()) {
+      const wait = $('#acilis'); wait.hidden = false;
+      try { await enter(); return; } catch (e) { console.warn(e); } finally { wait.hidden = true; }
+    }
     $('#giris').hidden = false; $('#giris-form').elements.kullanici.focus();
   })();
 })();

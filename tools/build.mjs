@@ -51,3 +51,11 @@ for (const lang of ['tr', 'en']) {
     console.log(path.relative(root, out), (html.length / 1024).toFixed(1) + ' KB');
   }
 }
+
+// Panel dosyalarının adresine sürüm damgası ekler: güncelleme tarayıcı önbelleğine takılmasın
+const panel = path.join(root, 'panel/index.html');
+let ph = fs.readFileSync(panel, 'utf8');
+for (const f of ['assets/css/panel.css', 'assets/js/config.js', 'assets/js/render.js', 'assets/js/panel.js']) {
+  ph = ph.replace(new RegExp('\\.\\./' + f.replace(/\./g, '\\.') + '(\\?v=\\w+)?"'), '../' + v(f) + '"');
+}
+fs.writeFileSync(panel, ph);

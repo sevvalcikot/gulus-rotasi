@@ -32,6 +32,7 @@ label:has(> input[type=file]:focus-visible) { outline: 3px solid var(--yaprak); 
 
 /* giriş */
 .giris { display: grid; place-items: center; min-height: 100dvh; padding: 24px; background: var(--yaprak); }
+.acilis-bilgi { display: grid; place-items: center; min-height: 100dvh; margin: 0; background: var(--yaprak); color: #fff; font-weight: 600; }
 .giris-kart { width: min(400px, 100%); padding: 36px 32px 30px; border-radius: 18px 18px 60px 60px; background: #fff; border-top: 14px solid var(--gulus); }
 .giris-marka { font: 800 1.15rem/1.2 Parkinsans, sans-serif; color: var(--yaprak); }
 .giris-kart h1 { margin: 4px 0 22px; }
