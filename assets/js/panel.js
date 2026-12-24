@@ -348,7 +348,8 @@
   async function enter() {
     const me = await api.list('final_admins');
     if (!me.length) { await api.logout(); throw new Error('Bu hesabın panel yetkisi yok.'); }
-    await load(); $('#giris').hidden = true; $('#panel').hidden = false; $('#kim').textContent = api.session().email; draw();
+    await load(); $('#giris').hidden = true; $('#panel').hidden = false; $('#kim').textContent = api.session().email.replace(/^(.{2}).*(@.*)$/, '$1•••$2');  /* rapor görüntülerinde ve videoda kullanıcı adı görünmesin */
+    draw();
   }
   $('#giris-form').onsubmit = async (e) => {
     e.preventDefault(); const f = e.target, err = $('#giris-hata'), b = $('button[type=submit]', f); err.hidden = true;
