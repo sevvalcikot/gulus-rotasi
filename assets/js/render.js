@@ -314,7 +314,7 @@
       k += 1;
       return `<figure><button type="button" data-buyut="${k}" aria-label="${c.ui.open}: ${esc(c.L(g, 'title'))}">${c.img(g.src, c.L(g, 'title'), { sizes: '(max-width:640px) 92vw, 400px' })}</button>${cap}</figure>`;
     }).join('')}</div></div></section>
-    <dialog class="buyuk-foto" data-isik aria-label="${esc(c.L(c.here, 'title'))}"><img src="" alt=""><p><b></b><span></span></p><button type="button" data-kapa aria-label="${c.ui.closeBig}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" data-yon="-1" aria-label="${c.ui.prevPhoto}">${ARROW}</button><button type="button" data-yon="1" aria-label="${c.ui.nextPhoto}">${ARROW}</button></dialog>`;
+    <dialog class="buyuk-foto" data-isik aria-label="${esc(c.L(c.here, 'title'))}"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""><p><b></b><span></span></p><button type="button" data-kapa aria-label="${c.ui.closeBig}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><button type="button" data-yon="-1" aria-label="${c.ui.prevPhoto}">${ARROW}</button><button type="button" data-yon="1" aria-label="${c.ui.nextPhoto}">${ARROW}</button></dialog>`;
   };
 
   const tagList = (c, x) => { const t = arr(x[c.lang] && x[c.lang].tags).length ? x[c.lang].tags : arr(x.tr.tags); return `<ul class="etiketler" aria-label="${c.ui.tags}">${t.map((k) => `<li>#${esc(k)}</li>`).join('')}</ul>`; };

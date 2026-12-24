@@ -51,7 +51,7 @@ a:hover > .ok { transform: translateX(4px); }
 .acilis .dugme:hover, .film .dugme:hover { background: #fff; color: var(--ink); }
 
 /* ---------- üst bölüm ---------- */
-.ust { position: sticky; top: 0; z-index: 50; background: var(--yaprak); color: #fff; }
+.ust { position: sticky; top: 0; z-index: 50; background: var(--yaprak); color: #fff; box-shadow: 0 1px 0 var(--yaprak); } /* gölge: yakınlaştırılmış ekranda menünün altında beyaz çizgi çıkmasın */
 .ust-ic { display: flex; align-items: center; gap: 20px; min-height: 84px; }
 .marka { display: grid; gap: 1px; margin-right: auto; text-decoration: none; }
 .marka img { width: auto; max-width: 200px; height: 46px; object-fit: contain; object-position: left center; }
